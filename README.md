@@ -11,6 +11,12 @@ I first got interested in Computer Science while taking some classes centered ar
 I enjoy exploring new programming languages, figuring out how to solve challenging problems, and finding different ways software can make life easier.
 
 
+## Table of Contents
+- [About Me](#about-me)
+- [Languages and Technologies](#languages-and-technologies)
+- [Currently Learning](#currently-learning)
+- [Let's Connect!](#lets-connect)
+
 ## About Me
 
 - I particularly enjoy systems programming and working with databases.
